@@ -1,0 +1,2 @@
+# Adaptive Intelligence
+Use caller-supplied task features for predictive routing; progressive escalation requires observable failure or existing risk/capability floors. Budget optional calls only. Context delta requires complete same-scope snapshots and retained access to unchanged evidence. Partial or mismatched snapshots require full review. Compare verified passing results for the same case only; observations are advisory and cannot override safety floors. No automatic learning, host switch, hidden token measurement or background work.

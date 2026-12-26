@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Smart Router"
+  short_description: "Экономия ресурсов и выбор режима"
+  default_prompt: "Выполни задачу с минимально достаточным уровнем рассуждений и инструментами."
+policy:
+  allow_implicit_invocation: true

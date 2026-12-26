@@ -1,0 +1,9 @@
+# Adaptive Budget 1.2 — optional planning
+
+This feature uses only already-available, authorized remaining percentages for 5-hour and weekly windows. It does not retrieve the account's usage on its own. Never load a reference or open Usage merely to assess a simple turn. If evidence is insufficient, continue ordinary Instant First routing without pretending to know the resource pressure.
+
+Local conservative defaults (not platform quotas): freshness up to 15 minutes by source timestamp; current reset window; verified account scope and quota denominator; subtract display resolution as a conservative lower bound. If either verified remaining percent is at most 10%, critical: cap optional primary calls at zero. At most 25%, low: cap at one. Both normal, normal: retain original budget. Missing/stale/conflicting data: unknown unless an independently valid low/critical observation warrants caution. Fresh contradictory records for a metric cannot establish its state. No data fetching, estimation of tokens, or automatic account changes.
+
+Budget only unnecessary/optional work. Keep mandatory safety, freshness, accuracy, user requests, authorization, dependency checks and model/tool capability floors. Quality profile retains original budget; explicit budget cannot be increased. Opt-out/idle does not plan. Do not silently drop mandatory work or reduce model solely because usage is low. If the necessary capability is unavailable, state the real blocker. Use a recommendation to switch before the next message only when appropriate; no supported automatic return API found.
+
+The Python reference budget.py uses existing Usage validation, assess_turn and plan_calls; it is optional and not automatically executed by ChatGPT. Tests use synthetic inputs, no measured savings. Thresholds are adjustable in future releases if needed.

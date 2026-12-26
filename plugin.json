@@ -1,0 +1,59 @@
+{
+  "name": "ai-smart-router",
+  "version": "1.7.0",
+  "description": "Minimum sufficient reasoning, context and tools.",
+  "author": {
+    "name": "Александр"
+  },
+  "keywords": [
+    "chatgpt",
+    "model-routing",
+    "productivity"
+  ],
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AI Smart Router — Alexander",
+        "developerName": "Александр",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "shortDescription": "Plan effort and refine prompts",
+        "longDescription": "AI Smart Router helps you shorten prompts while retaining constraints, choose a reasoning level and plan necessary checks. It can suggest ways to avoid repeated tool calls. It does not change models, read hidden quotas or guarantee savings.",
+        "defaultPrompt": [
+          "Shorten my prompt without dropping requirements.",
+          "Recommend a reasoning level for my task.",
+          "Plan the checks needed for a software update."
+        ],
+        "websiteURL": "https://ai-smart-router-alexander.a81593976.chatgpt.site/",
+        "supportURL": "https://ai-smart-router-alexander.a81593976.chatgpt.site/support/",
+        "privacyPolicyURL": "https://ai-smart-router-alexander.a81593976.chatgpt.site/privacy/",
+        "termsOfServiceURL": "https://ai-smart-router-alexander.a81593976.chatgpt.site/terms/",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "prompts": [
+          "Shorten this prompt while keeping both constraints: export the records as CSV and preserve the original dates. Do not edit the database.",
+          "Какой режим выбрать для перевода одного предложения? Объясни кратко.",
+          "Plan a database migration with backups, rollback and integrity checks. Do not execute it.",
+          "При условном подтверждённом остатке лимита 8% сколько необязательных вызовов допустимо в экономном режиме?"
+        ],
+        "commerce": false,
+        "commerce_description": "Free to use. No purchases or payments."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Restores general routing, evidence, budget and verification policy references and regression tests from the private 1.5 engine, with generic project profiles. No account history, telemetry or paid infrastructure.",
+        "translations": {
+          "ru-RU": {
+            "subtitle": "Оптимизация запросов",
+            "description": "Помогает сократить запрос без потери требований, выбрать уровень рассуждений и спланировать проверки. Не переключает модели, не читает скрытые лимиты и не гарантирует экономию."
+          }
+        }
+      }
+    }
+  }
+}
